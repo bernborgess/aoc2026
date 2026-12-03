@@ -1,0 +1,6 @@
+# Ignore files w/o extension = binary
+*
+# Unignore all with extensions
+!*.*
+# Unignore all dirs
+!*/
