@@ -6,52 +6,27 @@ on:
     - cron: '0 */4 1-31 12 *'
   workflow_dispatch:
 
-concurrency:
-  group: aoc-badges-main
-  cancel-in-progress: false
-
 permissions:
   contents: write
+
+concurrency:
+  group: aoc-badges
+  cancel-in-progress: false
 
 jobs:
   update:
     runs-on: ubuntu-latest
-
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v4
         with:
           ref: main
-          fetch-depth: 0
 
-      # Always synchronize with the latest remote main
-      - name: Sync with latest main
-        run: |
-          git fetch origin main
-          git checkout -B main origin/main
-
-      - name: Update Advent of Code badges
-        uses: joblo2213/aoc-badges-action@v3
+      - uses: joblo2213/aoc-badges-action@v3
         with:
           userid: 4492736
           session: ${{ secrets.AOC_SESSION }}
 
-      # Commit, rebase and push safely
-      - name: Commit and push README
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-
-          git add README.md
-
-          if git diff --cached --quiet; then
-            echo "No README changes detected."
-            exit 0
-          fi
-
-          git commit -m "Update Advent of Code badges"
-
-          git fetch origin main
-          git rebase origin/main
-
-          git push origin HEAD:main
+      - uses: stefanzweifel/git-auto-commit-action@v4
+        with:
+          commit_message: Update badges
+          file_pattern: README.md
