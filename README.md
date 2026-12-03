@@ -1,16 +1,11 @@
-
 <div align="center">
 
-# 🎄 Advent of Code 🎄
+# 🎄 Advent of Code 2026
 
-### ❄️ Merry Coding Christmas! ❄️
-
-![](./assets/xmas-background.jpg)
-
-*Solving puzzles, one star at a time.* ✨
+*It's the most wonderful time of the year...* ✨
 
 ![](https://img.shields.io/badge/day%20📅-3-blue) ![](https://img.shields.io/badge/stars%20⭐-6-yellow) ![](https://img.shields.io/badge/days%20completed-3-red)
 
-🎅 🎁 🎄 ❄️ ⭐ ❄️ 🎄 🎁 🎅
+Would Santa like the C++ I coded this year?
 
 </div>
