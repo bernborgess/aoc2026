@@ -1,1 +1,2 @@
-*.ex linguist-detectable=false
+*.ex linguist-vendored
+*.exs linguist-vendored
