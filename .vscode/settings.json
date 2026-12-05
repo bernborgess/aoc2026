@@ -1,0 +1,8 @@
+{
+    "haskell.upgradeGHCup": false,
+    "haskell.manageHLS": "PATH",
+    "haskell.serverExecutablePath": "haskell-language-server-wrapper",
+    "nixEnvSelector.suggestion": false,
+    "nixEnvSelector.nixFile": "${workspaceFolder}/shell.nix",
+    "nixEnvSelector.useFlakes": false
+}
