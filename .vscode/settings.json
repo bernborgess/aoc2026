@@ -3,6 +3,10 @@
     "haskell.manageHLS": "PATH",
     "haskell.serverExecutablePath": "haskell-language-server-wrapper",
     "nixEnvSelector.suggestion": false,
+    "C_Cpp.autocomplete": "disabled",
+    "C_Cpp.default.cppStandard": "c++20",
+    "C_Cpp.default.intelliSenseMode": "linux-clang-x64",
+    "C_Cpp.default.compilerPath": "/nix/store/xjvnndnlp58385j5wvb55xzfyvh8zdmp-clang-wrapper-21.1.8/bin/clang++",
     "nixEnvSelector.nixFile": "${workspaceFolder}/shell.nix",
-    "nixEnvSelector.useFlakes": false
+    "nixEnvSelector.useFlakes": false,
 }
