@@ -31,7 +31,7 @@ unordered_map<int, unordered_map<int, int>> dist;
 void bfs(int s) {
     queue<int> q({s});
     dist[s][s] = 0;
-    while (!q.empty()) {
+    while (not q.empty()) {
         int v = q.front();
         q.pop();
         for (int w : G[v]) {
